@@ -12,5 +12,4 @@ Step-by-step programming and troubleshooting guides for trunked radio systems on
 * **[ETSI DMR T3](ETSI_DMR_T3.md):** How to guide to ETSI DMR Tier III.
 
 ## Coming Soon
-* **DMR Tier III & Capacity Max:** Control-channel setup, `Accept Invalid CRC`, and listen-only configuration.
 * **NXDN Trunking:** System and voice-channel setup notes.
