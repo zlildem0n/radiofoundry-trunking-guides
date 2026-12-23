@@ -8,6 +8,9 @@ Step-by-step programming and troubleshooting guides for trunked radio systems on
 * **[P25 Simulcast Troubleshooting](P25_Simulcast.md):** Fixing multipath distortion and receiver overload on direct-conversion handhelds.
 * **[P25 System Differences](P25_System_Differences.md):** The differences between each P25 system.
 
+## DMR Trunking
+* **[DMR Tier III](DMR.md):** How to guide to DMR Tier III Trunking.
+
 ## Coming Soon
 * **DMR Tier III & Capacity Max:** Control-channel setup, `Accept Invalid CRC`, and listen-only configuration.
 * **NXDN Trunking:** System and voice-channel setup notes.
