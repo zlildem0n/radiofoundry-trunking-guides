@@ -8,12 +8,14 @@ Step-by-step programming and troubleshooting guides for trunked radio systems on
 * **[P25 Simulcast Troubleshooting](P25_Simulcast.md):** Fixing multipath distortion and receiver overload on direct-conversion handhelds.
 * **[P25 System Differences](P25_System_Differences.md):** The differences between each P25 system.
 
+
 ## DMR Trunking
-* **[ETSI DMR T3](ETSI_DMR_T3.md):** How to guide to ETSI DMR Tier III.
+* **[ETSI DMR T3](ETSI_DMR_T3.md):** Step-by-step setup for standard open-standard DMR Tier III control-channel trunking.
+* **[DMR Capacity Max](DMR_Capacity_Max.md):** Native Tier III trunking setup for Capacity Max systems, including using Accept Invalid CRC and listen-only mode.
+* **[DMR Connect Plus](DMR_Connect_Plus.md):** Workaround guide for monitoring proprietary Connect Plus repeaters using conventional DMR channels with Digital Monitor (DMon)
 
 ## Coming Soon
-* **NXDN Trunking:** System and voice-channel setup notes.
-
+* **NXDN Trunking:** System and voice-channel setup notes. Will be added once it is added to the firmware.
 
 
 ## Disclaimer & Attribution
