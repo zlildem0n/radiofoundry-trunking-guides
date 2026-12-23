@@ -1,8 +1,12 @@
-# radiofoundry-trunking-guides
-How to guides on how to program trunking systems on the Radiofoundry firmware
+# RadioFoundry Trunking Guides
 
-P25 Multi Site Guide - https://github.com/zlildem0n/radiofoundry-trunking-guides/blob/main/P25_Multi_Site.md
+Step-by-step programming and troubleshooting guides for trunked radio systems on [RadioFoundry](https://radiofoundry.org) firmware.
 
-P25 Simulcast - https://github.com/zlildem0n/radiofoundry-trunking-guides/blob/main/P25_Simulcast.md
+## P25 Trunking
+* **[Single-Site P25 Setup](P25_Single_Site.md):** Step-by-step walkthrough for a single tower or county simulcast cell.
+* **[Multi-Site P25 Setup](P25_Multi_Site.md):** Regional and statewide P25 setup, control-channel ordering, and RX Group Lists.
+* **[P25 Simulcast Troubleshooting](P25_Simulcast.md):** Fixing multipath distortion and receiver overload on direct-conversion handhelds.
 
-P25 Single site - https://github.com/zlildem0n/radiofoundry-trunking-guides/blob/main/P25_Single_Site.md
+## Coming Soon
+* **DMR Tier III & Capacity Max:** Control-channel setup, `Accept Invalid CRC`, and listen-only configuration.
+* **NXDN Trunking:** System and voice-channel setup notes.
