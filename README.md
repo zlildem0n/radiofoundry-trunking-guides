@@ -9,7 +9,7 @@ Step-by-step programming and troubleshooting guides for trunked radio systems on
 * **[P25 System Differences](P25_System_Differences.md):** The differences between each P25 system.
 
 ## DMR Trunking
-* **[DMR Tier III](DMR.md):** How to guide to DMR Tier III Trunking.
+* **[ETSI DMR T3](ETSI_DMR_T3.md):** How to guide to ETSI DMR Tier III.
 
 ## Coming Soon
 * **DMR Tier III & Capacity Max:** Control-channel setup, `Accept Invalid CRC`, and listen-only configuration.
