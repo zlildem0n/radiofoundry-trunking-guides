@@ -24,3 +24,8 @@ Step 3: Add Talkgroups and an RX Group List
 
 1. Go to Contacts and add each target talkgroup as a Group Call with its decimal ID.
 2. Go to RX Group Lists, click Add, name the list, and add up to 32 Group Call contacts.
+
+
+Channel Plan & LSNs (When Entering Just the Control Channel Isn't Enough)
+
+• When Entering Only the Control Channel (CC) Works: • If the system broadcasts explicit frequencies in its grant messages (or uses a standard band plan), RadioFoundry automatically tunes voice calls using only the control channel frequency. • When You Must Enter the Channel Plan (LSN + RX Frequency): • Many DMR Tier III systems only broadcast Logical Channel Numbers (LCN) or Logical Slot Numbers (LSN) over the control channel without sending the actual MHz frequency. • If your radio locks onto the control channel (shows active talkgroup grants) but never tunes to voice audio, open the system's Channel Plan table in the Codeplug Editor and enter each repeater's LSN and RX Frequency. • How to Convert RadioReference LCN to RadioFoundry LSN: • RadioReference usually lists repeater LCNs (1, 2, 3...), whereas DMR Tier III systems assign grants by LSN (Logical Slot Number): • Slot 1 LSN = (LCN × 2) - 1 • Slot 2 LSN = LCN × 2 • Quick Example: If LCN 1 is 461.6125 MHz, enter LSN 1 = 461.6125 MHz (Slot 1) and LSN 2 = 461.6125 MHz (Slot 2). If LCN 2 is 462.1125 MHz, enter LSN 3 = 462.1125 MHz and LSN 4 = 462.1125 MHz.
