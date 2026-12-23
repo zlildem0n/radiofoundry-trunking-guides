@@ -26,6 +26,9 @@ Please allow up to 24 hours for these guides to be updated when new firmware fea
 * **Unsupported bands**:
 700/800 - Even though you can type it in, It might not rx on those bands.
 
+* **Links**:
+* **[Radiofoundry's update commits on github](https://github.com/RadioFoundry/RadioFoundry/commits/main/))**
+
 
 ## Disclaimer & Attribution
 
