@@ -26,6 +26,15 @@ Step 3: Add Talkgroups and an RX Group List
 2. Go to RX Group Lists, click Add, name the list, and add up to 32 Group Call contacts.
 
 
+Step 4: Create the Channel, Enable Accept Invalid CRC, and Assign a Zone
+
+1. Open the Channels tab and select Add.
+2. Set Mode to DMR Tier III, link your Capacity Max system, and check RX Only.
+3. Pick your RX Group List (or check Follow every group of the system to monitor all unencrypted calls).
+4. Turn on Accept Invalid CRC if the radio stays on "Searching". Capacity Max sites commonly alter checksums on control and voice link frames, and this setting lets RadioFoundry decode them while forcing receive-only operation.
+5. Place the channel into a Zone and select Write to Radio (plus save a local codeplug backup).
+
+
 Channel Plan & LSNs (When Entering Just the Control Channel Isn't Enough)
 
 • When Entering Only the Control Channel (CC) Works: • If the system broadcasts explicit frequencies in its grant messages (or uses a standard band plan), RadioFoundry automatically tunes voice calls using only the control channel frequency. • When You Must Enter the Channel Plan (LSN + RX Frequency): • Many DMR Tier III systems only broadcast Logical Channel Numbers (LCN) or Logical Slot Numbers (LSN) over the control channel without sending the actual MHz frequency. • If your radio locks onto the control channel (shows active talkgroup grants) but never tunes to voice audio, open the system's Channel Plan table in the Codeplug Editor and enter each repeater's LSN and RX Frequency. • How to Convert RadioReference LCN to RadioFoundry LSN: • RadioReference usually lists repeater LCNs (1, 2, 3...), whereas DMR Tier III systems assign grants by LSN (Logical Slot Number): • Slot 1 LSN = (LCN × 2) - 1 • Slot 2 LSN = LCN × 2 • Quick Example: If LCN 1 is 461.6125 MHz, enter LSN 1 = 461.6125 MHz (Slot 1) and LSN 2 = 461.6125 MHz (Slot 2). If LCN 2 is 462.1125 MHz, enter LSN 3 = 462.1125 MHz and LSN 4 = 462.1125 MHz.
