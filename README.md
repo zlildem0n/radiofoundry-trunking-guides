@@ -28,6 +28,7 @@ Please allow up to 24 hours for these guides to be updated when new firmware fea
 
 ## Links
 * **[commits updates](https://github.com/RadioFoundry/RadioFoundry/commits/main/)**: This is the Radiofoundry's commits github page for every firmware update they push.
+* **[Issuess](https://github.com/RadioFoundry/RadioFoundry/issues)**: Here is where you can file a bug report / Request a new feature / Request a radio to be added.
 
 
 ## Disclaimer & Attribution
