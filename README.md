@@ -18,7 +18,10 @@ Step-by-step programming and troubleshooting guides for trunked radio systems on
 * **NXDN Trunking:** System and voice-channel setup notes. Will be added once it is added to the firmware.
 
 
-Note: Please allow up to 24 hours for these guides to be updated when new firmware features or trunking modes are released.
+## Notes: 
+
+* **Update Delays**
+Please allow up to 24 hours for these guides to be updated when new firmware features or trunking modes are released.
 
 
 ## Disclaimer & Attribution
