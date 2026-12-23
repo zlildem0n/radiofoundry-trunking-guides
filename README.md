@@ -18,4 +18,4 @@ Step-by-step programming and troubleshooting guides for trunked radio systems on
 
 ## Disclaimer & Attribution
 
-These guides are independent, community-created documentation written to help users program trunked radio systems on RadioFoundry. RadioFoundry, its firmware, name, and associated trademarks belong to The RadioFoundry Authors. All rights remain with their respective owners. [RadioFoundry](https://radiofoundry.org)
+These guides are independent, community-created documentation written to help users program trunked radio systems on RadioFoundry. RadioFoundry, its firmware, name, and associated trademarks belong to The RadioFoundry Authors. All rights remain with their respective owners. Radiofoundry's Website - [RadioFoundry](https://radiofoundry.org)
