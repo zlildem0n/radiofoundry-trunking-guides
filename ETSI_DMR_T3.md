@@ -15,14 +15,3 @@ How to Program It
 3. Create the Channel (Channels tab):
 	• Set Mode to DMR Tier III (or Trunked DMR), select your Tier III system, enable RX Only, and assign your RX Group List (or enable Follow every group of the system for discovery).
 	• Leave Accept Invalid CRC OFF on standard ETSI Tier III systems.
-
-2. Motorola Capacity Max (CapMax)
-
-Motorola Capacity Max is Motorola's Tier III-compliant trunking platform, though many systems alter the CRC checksum on their control-channel (TSCC) frames.
-
-How to Program It
-
-1. Set Up as DMR Tier III: Follow the exact same DMR Tier III system, contact, and channel steps above (with Registration / TX Mode set to Never (listen only)).
-2. If the Radio Sits Stuck on "Searching":
-	• Open the channel's settings in the Codeplug Editor and turn Accept Invalid CRC ON (this automatically locks the channel into RX-only mode).
-	• Enabling Accept Invalid CRC lets RadioFoundry decode Capacity Max control channels and repeated voice Link Control (LC) headers that use Motorola's modified checksum.
