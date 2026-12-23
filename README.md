@@ -13,3 +13,9 @@ Step-by-step programming and troubleshooting guides for trunked radio systems on
 
 ## Coming Soon
 * **NXDN Trunking:** System and voice-channel setup notes.
+
+
+
+## Disclaimer & Attribution
+
+These guides are independent, community-created documentation written to help users program trunked radio systems on RadioFoundry. RadioFoundry, its firmware, name, and associated trademarks belong to The RadioFoundry Authors. All rights remain with their respective owners.
