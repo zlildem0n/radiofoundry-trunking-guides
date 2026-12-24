@@ -9,9 +9,7 @@ Look up your local tower/site on RadioReference and note the following details:
 1. Control Channel Frequency (MHz): The primary control channel (marked with "c") and any alternate control channels (marked with "a") for your specific tower.
 2. NAC (Network Access Code, Hex): The 3-character hex NAC for that site (e.g., 293 or 1A0).
 3. WACN & System ID (Hex): Optional, though entering them ensures your radio locks strictly onto your target system if another network uses the same frequency.
-4. Talkgroup IDs (Decimal): The decimal Talkgroup IDs (TGID) for the dispatch and operations channels you want to hear.
-Note on Band Plans (IDEN): Most P25 Phase I and Phase II systems broadcast their frequency band plan automatically over the control channel. Leave the Band Plan table blank unless your system uses a non-standard custom band plan.
-
+4. Talkgroup IDs (Decimal — Optional if Using "Follow All"): The decimal Talkgroup IDs (TGID) for the dispatch and operations channels you want to hear. If you don't want to manually enter talkgroups, you can skip creating Contacts/RX Group Lists and simply check Follow every group of the system on your P25 trunked channel to hear all unencrypted traffic on the site.
 Step 2: Create the P25 System
 
 1. Open the RadioFoundry Codeplug Editor and read your radio (or open your saved codeplug backup).
