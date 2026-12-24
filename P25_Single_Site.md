@@ -1,8 +1,4 @@
 
-Setting Up a Single-Site P25 Trunked System in RadioFoundry
-
-This guide walks through programming a single-site P25 Phase I or Phase II trunked radio system (such as a single county simulcast cell or a single local state-system tower) into your radio using the RadioFoundry Codeplug Editor.
-
 Step 1: Gather Your Site Information
 
 Look up your local tower/site on RadioReference and note the following details:
@@ -10,6 +6,8 @@ Look up your local tower/site on RadioReference and note the following details:
 2. NAC (Network Access Code, Hex): The 3-character hex NAC for that site (e.g., 293 or 1A0).
 3. WACN & System ID (Hex): Optional, though entering them ensures your radio locks strictly onto your target system if another network uses the same frequency.
 4. Talkgroup IDs (Decimal — Optional if Using "Follow All"): The decimal Talkgroup IDs (TGID) for the dispatch and operations channels you want to hear. If you don't want to manually enter talkgroups, you can skip creating Contacts/RX Group Lists and simply check Follow every group of the system on your P25 trunked channel to hear all unencrypted traffic on the site.
+Note on Band Plans (IDEN): Most P25 Phase I and Phase II systems broadcast their frequency band plan automatically over the control channel. Leave the Band Plan table blank unless your system uses a non-standard custom band plan.
+
 Step 2: Create the P25 System
 
 1. Open the RadioFoundry Codeplug Editor and read your radio (or open your saved codeplug backup).
@@ -22,7 +20,7 @@ Step 2: Create the P25 System
 4. Add your Control Channels:
 	• Enter the primary control channel ("c") first, followed by any alternate control channels ("a") for that site.
 
-Step 3: Add Talkgroups (Contacts) & an RX Group List
+Step 3: Add Talkgroups (Contacts) & an RX Group List (Optional if Using "Follow All")
 
 1. Navigate to the Contacts tab and create an entry for each talkgroup you want to monitor:
 	• Name: Display label for the talkgroup (e.g., Fire Dispatch, EMS Ops).
@@ -42,7 +40,7 @@ Step 4: Create the P25 Trunked Channel & Assign a Zone
 	• Choose Which Talkgroups to Follow:
 		• Single Talkgroup: Select it in Contact and leave RX Group List blank.
 		• Multiple Specific Talkgroups (Recommended): Assign your RX Group List (the radio follows both the channel's Contact and all talkgroups in the RX Group List) and leave Follow every group of the system unchecked.
-		• All Site Activity (Discovery Mode): Check Follow every group of the system (Follow All) to hear every unencrypted talkgroup active on that tower.
+		• All Site Activity (Follow All / Discovery Mode): Check Follow every group of the system to hear every unencrypted talkgroup active on that tower without needing any Contacts or RX Group Lists.
 3. Navigate to the Zones tab and add your new P25 Trunked channel to a zone.
 4. Click Write to Radio (and save a local backup of your codeplug).
 
