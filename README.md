@@ -3,8 +3,8 @@
 Step-by-step programming and troubleshooting guides for trunked radio systems on [RadioFoundry](https://radiofoundry.org) firmware.
 
 ## P25 Trunking
-* **[Single-Site P25 Setup](P25_Single_Site.md):** Step-by-step walkthrough for a single tower or county simulcast cell.
-* **[Multi-Site P25 Setup](P25_Multi_Site.md):** Regional and statewide P25 setup, control-channel ordering, and RX Group Lists.
+* **[P25 Single-Site Setup](P25_Single_Site.md):** Step-by-step walkthrough for a single tower or county simulcast cell.
+* **[P25 Multi-Site Setup](P25_Multi_Site.md):** Regional and statewide P25 setup, control-channel ordering, and RX Group Lists.
 * **[P25 Simulcast Setup](P25_Simulcast.md):** Step-by-step walkthrough for programming a P25 simulcast cell and optimizing reception on direct-conversion handhelds.
 * **[P25 Simulcast Troubleshooting](P25_Simulcast.md):** Fixing multipath distortion and receiver overload on direct-conversion handhelds.
 * **[P25 System Differences](P25_System_Differences.md):** The differences between each P25 system.
