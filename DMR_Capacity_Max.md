@@ -65,5 +65,7 @@ RadioFoundry supports multi-site roaming on DMR Tier III and Capacity Max system
 Quick Troubleshooting
 
 • Stuck on "Searching" or Dropping Calls Mid-Transmission (Showing "In Call"): Turn on Accept Invalid CRC on the channel (and make sure you are running recent main firmware).
+
 • Locks Onto Control Channel With No Voice Audio: Enter both Slot 1 ((LCN × 2) - 1) and Slot 2 (LCN × 2) LSN + RX Frequency rows in the system's Channel Plan table.
+
 • Won't Roam to a Neighbor Tower With a Different Color Code: Add that neighbor tower's control channel frequency directly to your system's Control Channels list (so the radio doesn't have to wait for an over-the-air adjacent-site broadcast to learn its Color Code).
